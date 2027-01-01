@@ -1,0 +1,89 @@
+name: muhasibak
+description: تطبيق محاسبك - نظام محاسبي للمحلات الصغيرة والمتوسطة
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.12.0
+  firebase_auth: ^5.5.1
+  cloud_firestore: ^5.6.5
+  firebase_storage: ^12.4.4
+
+  # State Management
+  provider: ^6.1.1
+  path: ^1.9.1
+
+  # Local Storage
+  sqflite: ^2.4.2+1
+  shared_preferences: ^2.2.2
+
+  # UI
+  flutter_screenutil: ^5.9.0
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  shimmer: ^3.0.0
+  fl_chart: ^0.66.0
+  intl: ^0.19.0
+  image_picker: ^1.0.7
+  path_provider: ^2.1.5
+  share_plus: ^7.2.2
+  url_launcher: ^6.2.4
+  file_picker: ^6.1.1
+  archive: 4.0.9
+  connectivity_plus: ^5.0.2
+
+  # Utils
+  uuid: ^4.3.3
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.13
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.6
+  pdf: ^3.10.8
+  printing: ^5.11.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/splash.png
+    - assets/images/icon.png
+    - assets/fonts/
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon.png"
+  adaptive_icon_background: "#1A237E"
+  adaptive_icon_foreground: "assets/images/icon.png"
+  min_sdk_android: 21
+    
+    
+flutter_native_splash:
+  color: "#062A4d"
+  image: assets/images/splash.png
+  android_12:
+    color: "#062A4D"
+    image: assets/images/splash.png
